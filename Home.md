@@ -14,9 +14,8 @@ NB: you will need 2Gb+ micro-SD card (4Gb+ if you need UI)
 NB: all of my no-name cards worked, only one failed was Kingston(!), so try different ones.
 
 Then follow this sections:
-
+## [Suitable Radio cases](https://github.com/smx06/DIYorange/wiki/Suitable-Radio-cases)
 ## [Installing radio player (mpd)](https://github.com/smx06/DIYorange/wiki/Installing-mpd-&-mpc-&-remote-control-apps)
 ## [Cords & adapters](https://github.com/smx06/DIYorange/wiki/Cords-&-adapters)
-## [Suitable Radio cases](https://github.com/smx06/DIYorange/wiki/Suitable-Radio-cases)
 ## [WiFi ](https://github.com/smx06/DIYorange/wiki/WiFi-adapters-&-drivers)
 ## [Kpop/Jpop stations](https://github.com/smx06/DIYorange/wiki/radio-stations-list)

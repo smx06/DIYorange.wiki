@@ -1,6 +1,7 @@
 
 ## MPC (mpd control client)
-_**"apt-get mpc"**_
+
+install: _**"apt-get mpc"**_
 list of commands: [http://linux.die.net/man/1/mpc](http://linux.die.net/man/1/mpc)
 usefull commands:
 _mpc lsplaylists_

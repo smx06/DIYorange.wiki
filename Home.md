@@ -19,3 +19,4 @@ Then follow this sections:
 ## [Cords & adapters](https://github.com/smx06/DIYorange/wiki/Cords-&-adapters)
 ## [Suitable Radio cases](https://github.com/smx06/DIYorange/wiki/Suitable-Radio-cases)
 ## [WiFi ](https://github.com/smx06/DIYorange/wiki/WiFi-adapters-&-drivers)
+[Kpop/Jpop stations](https://github.com/smx06/DIYorange/wiki/radio-stations-list)

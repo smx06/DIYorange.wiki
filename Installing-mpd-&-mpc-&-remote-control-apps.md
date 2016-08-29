@@ -51,7 +51,7 @@ audio_buffer_size               "8192"
 
 save it: Ctrl+X - yes
 
-nano /root/mpd/playlists/kpop.m3u
+nano /root/mpd/playlists/kpopjpop.m3u
 
 paste:
 

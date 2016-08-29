@@ -76,7 +76,7 @@ ExecStart=/usr/bin/mpc play 1
 
 ExecStop=/usr/bin/mpc clear
 
-#RemainAfterExit=yes
+RemainAfterExit=yes
 
 [Install]
 

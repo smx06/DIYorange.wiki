@@ -60,4 +60,15 @@ But the price is just 0.5 usd!
 Looks ok for me (the real blue color is much more attractive then on screen):
 ![](http://i.imgur.com/xuZhXke.jpg)
 The secret: this is just electric wall mount panel! 
+
+IV.
+Etc.
+
+Also you can use any other suitable case you want (with line in):
+some suitable (imho) examples:
+![](http://i.imgur.com/V9ivk4g.jpg)
+https://www.aliexpress.com/item/wholesale-mini-pc-computer-laptop-wooden-speaker-USB-portable-music-box-free-shipping/32678377430.html?spm=2114.13010308.0.66.e2HASM
+
+![](http://i.imgur.com/IHI8irP.jpg)
+https://www.aliexpress.com/item/Mini-Protable-USB-2-0-Wired-Square-Music-Player-Speaker-3-5mm-audio-Speakers-for-Laptop/32641667798.html?spm=2114.13010308.0.81.e2HASM
  

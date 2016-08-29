@@ -35,3 +35,15 @@ iwconfig
 ip link set ra0 up (?)
 
 iwlist scan // watch wifi nets nearby
+
+Configuring home wifi:
+
+wpa_passphrase YOUR_WIFI_NET_NAME password > /root/wpa.conf
+
+nano /etc/network/interfaces
+
+->ssid/pass (from wpa.conf from above)
+
+/etc/init.d/networking restart
+
+

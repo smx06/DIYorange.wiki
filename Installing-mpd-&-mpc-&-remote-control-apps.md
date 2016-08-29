@@ -18,6 +18,7 @@ useful command to control volume level **"amixer set 'Lineout volume control' 90
 
 
 install MPD: _**"apt-get mpd"**_
+
 making folders:
 mkdir /root/mpd
 mkdir /root/music
@@ -42,7 +43,6 @@ nano /root/mpd/playlists/kpop.m3u
 
 
 
-
 # MPC (mpd control client)
 
 install: _**"apt-get mpc"**_
@@ -53,4 +53,43 @@ usefull commands:
 - _mpc lsplaylists_
 - _mpc load radio_ //radio.m3u
 - _mpc play 1_ //2,3,4...
+
+## Making mpc autostart (to start playing radio):
+
+Creating autostart service script:
+
+/etc/systemd/system/autompc.service
+
+[Unit]
+
+Description=myscript service
+
+After=syslog.target network.target sound.target
+
+[Service]
+
+Type=forking
+
+ExecStartPre=/bin/sh -c '/usr/bin/mpc load radio > /dev/null 2>&1 || :' #your radio.m3u 
+
+ExecStart=/usr/bin/mpc play 1
+
+ExecStop=/usr/bin/mpc clear
+
+#RemainAfterExit=yes
+
+[Install]
+
+WantedBy=default.target
+
+
+**Run in console**
+“systemctl enable autompc”
+
+>> says: ..created symlink…
+
+"systemctl start autompc"
+
+>>playing..
+
 

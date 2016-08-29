@@ -124,4 +124,12 @@ WantedBy=default.target
 
 >>playing..
 
+## Remote control apps
+
+- MPDroid (android)
+- MPDjs (ios)
+- Cantata (windows)
+- etc
+
+
 

@@ -1,13 +1,14 @@
-MPD (main radio/player)
+## MPD (main radio/player)
 
 checking audio out (jack) works ok:
 run **"alsamixer"** (needs hdmi connection to watch it most possibly, ssh seems displays not so good, but possible to do needed actions)
 select **"lineout"** , select "**M**" (shows Off by default, after M -> must show On)
+
+NB:
 useful command to control volume level **"amixer set 'Lineout volume control' 90%"** 
 
 
-
-install: _**"apt-get mpd"**_
+install MPD: _**"apt-get mpd"**_
 making folders:
 mkdir /root/mpd
 mkdir /root/music

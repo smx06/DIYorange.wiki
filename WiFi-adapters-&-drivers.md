@@ -4,6 +4,8 @@ https://www.aliexpress.com/item/Hot-Sale-Mini-PC-wifi-adapter-150M-USB-WiFi-ante
 
 https://www.aliexpress.com/item/Original-Xiaomi-WiFi-Portable-Mini-USB-Wireless-Router-Repeator-WiFi-USB-Adapter-with-1TB-Free-Cloud/32318777324.html?spm=2114.13010608.0.114.IXkApP
 
+NB: xiaomi can work as wifi hot-spot also! (not tested on Armbian yet)
+
 ## Compile Wifi driver (mt7601 xiaomi miwifi)
 
 git clone https://github.com/flexiti/mt7601.git

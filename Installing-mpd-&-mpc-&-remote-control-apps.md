@@ -34,9 +34,13 @@ paste this:
 \# Сonfiguration file for MPD.
 
 music_directory         "/root/music"
+
 playlist_directory      "/root/mpd/playlists"
+
 db_file                 "/root/mpd/database"
+
 bind_to_address         "any"
+
 input {
         plugin "curl"
 }

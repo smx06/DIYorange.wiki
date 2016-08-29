@@ -20,9 +20,10 @@ useful command to control volume level **"amixer set 'Lineout volume control' 90
 install MPD: _**"apt-get mpd"**_
 
 making folders:
-mkdir /root/mpd
-mkdir /root/music
-mkdir /root/mpd/playlists 
+
+- mkdir /root/mpd
+- mkdir /root/music
+- mkdir /root/mpd/playlists 
 
 editing configuration:
 
@@ -30,16 +31,12 @@ nano /etc/mpd.conf
 
 paste this:
 
-# Сonfiguration file for MPD.
+\# Сonfiguration file for MPD.
 
 music_directory         "/root/music"
-
 playlist_directory      "/root/mpd/playlists"
-
 db_file                 "/root/mpd/database"
-
 bind_to_address         "any"
-
 input {
         plugin "curl"
 }

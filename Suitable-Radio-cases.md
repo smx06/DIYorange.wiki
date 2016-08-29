@@ -61,8 +61,8 @@ Looks ok for me (the real blue color is much more attractive then on screen):
 ![](http://i.imgur.com/xuZhXke.jpg)
 The secret: this is just electric wall mount panel! 
 
-IV.
-Etc.
+# IV.
+## Etc.
 
 Also you can use any other suitable case you want (with line in):
 some suitable (imho) examples:
@@ -75,5 +75,5 @@ https://www.aliexpress.com/item/Mini-Protable-USB-2-0-Wired-Square-Music-Player-
 ![](http://i.imgur.com/GRFOX48.jpg)
 https://www.aliexpress.com/item/Original-Sardine-SDY-019-HIFI-Portable-Bluetooth-Speaker-10w-FM-Radio-wireless-USB-Amplifier-Stereo-Sound/32323392459.html?spm=2114.13010308.0.56.e2HASM
 
-P.S. Plz advise more useful choices (with pics & links)!
+## P.S. Plz advise more useful choices (with pics & links, esp if you tested em)!
  

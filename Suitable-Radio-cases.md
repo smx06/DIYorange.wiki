@@ -1,6 +1,7 @@
-Some useful cases:
+# Some useful cases:
 
-Loud (really loud) speaker:
+# I.
+## Loud (really loud) speaker:
 
 ![](https://ae01.alicdn.com/kf/HTB1N6T4GVXXXXaaXFXXq6xXFXXXt/221066997/HTB1N6T4GVXXXXaaXFXXq6xXFXXXt.jpg?size=114870&height=666&width=750&hash=f77fc35f18591266364839e3e729dc47)
 
@@ -11,10 +12,31 @@ Dismount back-side USB-socket so orng-pi power cord and audio cord go through th
 Dismounted USB-socket will be used inside the case to power on the speaker itself by USB cable
 connected to ornge-pi Usb. 
 Close the case, plug audio to the front audio-jack socket,
-plug the orng-pi power (2A! see the adapters section) and all works & looks like this:
+plug the orng-pi power (2A! see the adapters&cords section) and all works & looks like this:
 ![](http://i.imgur.com/iYJ4Ddo.jpg)
 
 can be obtained here (or nearby sellers),
 but now the price isn't so good (i did buy it for 5usd, so it was more interesting)
 https://www.aliexpress.com/item/Classic-electronic-myamp-after-engraving-high-bass-guitar-amplifier-adjustable-portable-speaker-mini-my-amp/32254822725.html?spm=2114.01010208.3.2.aN2fzf&ws_ab_test=searchweb201556_10,searchweb201602_3_10048_10047_10065_10046_9986_10045_10017_107_10060_414_10061_10062_10057_10056_10037_10055_10054_301_10033_10059_10032_10058_10052_10053_10050_10051,searchweb201603_7&btsid=a67768d2-d5bd-4290-9f58-60f5c726bc2a
 
+# II.
+## Full radio (FM)
+There are a lot of pretty Radios (including retro ones) 
+Most have huge empty space inside or even a big batteries space. So you can mount anything there.
+Just verify there is a AUX/line-in slot (to connect orng-pi audio)
+better if AUX connector is dismountable (to put orng-pi audio cord inside the case and left nothing outside) 
+
+There are a few of power choices:
+- if radio uses 5V DC adapter then just split it between radio & orng-pi, easiest choice
+- many radios use 9V DC with external power adapter (~0.8 - 1.2 A)
+(this will be not so comfortable cause orng-pi uses 5V DC / 2A 
+ but you can power it directly from orng-pi Usb with some voltage-Up converter like this:
+https://www.aliexpress.com/item/DC-DC-Mobile-Power-USB-DC-5V-to-9V-WIFI-Router-modem-Ethernet-Switch-Solar-Charger/32237416525.html?spm=2114.13010608.0.75.ESi6a2 )
+- some use 220/110V which is converted inside the Radio case (to 12V AC or somth)
+  such is easier to handle: just split 220V cord inside the radio with 2nd cord going to orng-pi 
+  adapter 220V AC->5V DC - see adapters section)
+  it can look like this:
+  ![](http://i.imgur.com/5m5rIkS.jpg)
+
+
+ 

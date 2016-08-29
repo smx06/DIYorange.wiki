@@ -71,4 +71,9 @@ https://www.aliexpress.com/item/wholesale-mini-pc-computer-laptop-wooden-speaker
 
 ![](http://i.imgur.com/IHI8irP.jpg)
 https://www.aliexpress.com/item/Mini-Protable-USB-2-0-Wired-Square-Music-Player-Speaker-3-5mm-audio-Speakers-for-Laptop/32641667798.html?spm=2114.13010308.0.81.e2HASM
+
+![](http://i.imgur.com/GRFOX48.jpg)
+https://www.aliexpress.com/item/Original-Sardine-SDY-019-HIFI-Portable-Bluetooth-Speaker-10w-FM-Radio-wireless-USB-Amplifier-Stereo-Sound/32323392459.html?spm=2114.13010308.0.56.e2HASM
+
+P.S. Plz advise more useful choices (with pics & links)!
  

@@ -1,11 +1,20 @@
-## MPD (main radio/player)
+## Checking audio out (jack) works ok
 
-checking audio out (jack) works ok:
-run **"alsamixer"** (needs hdmi connection to watch it most possibly, ssh seems displays not so good, but possible to do needed actions)
+install alsa(audio): **"apt-get alsa-base"**
+
+run **"alsamixer"** 
+
+(needs hdmi connection to watch it most possibly, ssh seems displays not so good, but possible to do needed actions)
+
 select **"lineout"** , select "**M**" (shows Off by default, after M -> must show On)
+
+test sound: **"aplay your.mp3"**
 
 NB:
 useful command to control volume level **"amixer set 'Lineout volume control' 90%"** 
+
+## MPD (main radio/player)
+
 
 
 install MPD: _**"apt-get mpd"**_
@@ -34,7 +43,7 @@ nano /root/mpd/playlists/kpop.m3u
 
 
 
-## MPC (mpd control client)
+# MPC (mpd control client)
 
 install: _**"apt-get mpc"**_
 

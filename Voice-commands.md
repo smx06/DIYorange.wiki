@@ -1,3 +1,7 @@
+TODO: replace google voice recognition with Google Offline dict or Spinx: 
+https://sourceforge.net/p/cmusphinx/discussion/help/thread/0fa4417e/ https://habrahabr.ru/post/237589/
+
+
 
 ## Install Voice synthesis
 

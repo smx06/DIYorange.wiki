@@ -34,7 +34,7 @@ wget -q -O- "$URL" | awk -F\' '/acm_RecentLocationsCarousel\.push/{print "Now is
 
 ### sayforecast.sh
 
-#!/bin/sh
+\#!/bin/sh
 /root/0/forecast.sh | festival --tts --language english
 
 ### launcher.sh

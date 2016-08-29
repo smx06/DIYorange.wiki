@@ -25,16 +25,25 @@ mkdir /root/music
 mkdir /root/mpd/playlists 
 
 editing configuration:
+
 nano /etc/mpd.conf
+
 paste this:
+
 # Сonfiguration file for MPD.
+
 music_directory         "/root/music"
+
 playlist_directory      "/root/mpd/playlists"
+
 db_file                 "/root/mpd/database"
+
 bind_to_address         "any"
+
 input {
         plugin "curl"
 }
+
 audio_buffer_size               "8192"
 
 save it: Ctrl+X - yes

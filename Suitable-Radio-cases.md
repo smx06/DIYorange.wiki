@@ -11,7 +11,8 @@ Dismount back-side USB-socket so orng-pi power cord and audio cord go through th
 Dismounted USB-socket will be used inside the case to power on the speaker itself by USB cable
 connected to ornge-pi Usb. 
 Close the case, plug audio to the front audio-jack socket,
-plug the orng-pi power (2A!) and all works.
+plug the orng-pi power (2A! see the adapters section) and all works & looks like this:
+![](http://i.imgur.com/iYJ4Ddo.jpg)
 
 can be obtained here (or nearby sellers),
 but now the price isn't so good (i did buy it for 5usd, so it was more interesting)

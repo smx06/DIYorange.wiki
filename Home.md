@@ -6,7 +6,7 @@ https://www.aliexpress.com/item/Orange-Pi-PC-linux-and-android-mini-PC-Beyond-Ra
 
 NB: You can get orng-pi-lite with builtin wifi (even cheaper!)
 https://www.aliexpress.com/item/Orange-Pi-Lite-Support-ubuntu-linux-and-android-mini-PC-Beyond-and-Compatible-with-Raspberry/32662738571.html?spm=2114.13010608.0.131.SD9OJb
-    but it has no audio jack, so you'll need an USB audio card (cheap usb-audio produce only phone-out with low    sound level. So without connecting usb-audio to amp, the sound level will not be super loud)
+    but it has no audio jack, so you'll need an USB audio card (cheap usb-audio produce only phone-out with low    sound level. So without connecting usb-audio to amp, the sound level will not be super loud, i.e. similar to your smartphone out)
 
 Then install Armbian OS:
 http://www.armbian.com/orange-pi-pc/

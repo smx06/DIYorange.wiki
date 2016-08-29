@@ -38,5 +38,17 @@ https://www.aliexpress.com/item/DC-DC-Mobile-Power-USB-DC-5V-to-9V-WIFI-Router-m
   it can look like this:
   ![](http://i.imgur.com/5m5rIkS.jpg)
 
+The hard part will be the power switch for orng-pi (On/Off),
+cause main FM Radio on/off button will not switch Off your orng-pi, so if you don't want to make orng-pi work instantly (dont know how much power it consumes but guess not so notable, but..), plugging and unplugging via the cord itself is not very comfortable.
+So you need to embed some switch like this to turn Off orng-pi:
+https://www.aliexpress.com/item/New-USB-Cable-With-ON-OFF-Switch-Toggle-Power-Control-For-Arduino-Raspberry-Pi/32655317937.html?spm=2114.13010608.0.59.ESi6a2
+or use USB/power cord with similar switch like this:
+https://www.aliexpress.com/item/New-Banana-Pi-M2-USB-Switch-Cable-USB-Wire-To-DC-Port-Charging-Switch-Cable-For/32521915580.html?spm=2114.13010608.0.130.Fmw7B7
+
+and the hardest will be to make this switch look Ok on your back panel (if you care),
+it can be something like this (after working with fretsaw or candent knife):
+![](http://i.imgur.com/npB0srK.jpg)
+ 
+
 
  

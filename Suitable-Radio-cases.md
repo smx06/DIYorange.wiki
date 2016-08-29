@@ -48,6 +48,9 @@ https://www.aliexpress.com/item/New-Banana-Pi-M2-USB-Switch-Cable-USB-Wire-To-DC
 and the hardest will be to make this switch look Ok on your back panel (if you care),
 it can be something like this (after working with fretsaw or candent knife):
 ![](http://i.imgur.com/npB0srK.jpg)
+
+So the final result could look like brand new Radio (which plays both FM and WiFi!):
+![](http://i.imgur.com/746Vhh7.jpg)
  
 
 

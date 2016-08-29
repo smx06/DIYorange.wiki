@@ -49,9 +49,15 @@ and the hardest will be to make this switch look Ok on your back panel (if you c
 it can be something like this (after working with fretsaw or candent knife):
 ![](http://i.imgur.com/npB0srK.jpg)
 
-So the final result could look like brand new Radio (which plays both FM and WiFi!):
+So the final result could look like brand new Radio (which plays both FM and WiFi!), aux will switch it to your orng-pi Internet rdio:
 ![](http://i.imgur.com/746Vhh7.jpg)
  
+# III.
+## "iCase" :-)
 
-
+The simplistic case (without built-in loud speaker , so you need to connect any external one to play)
+But the price is just 0.5 usd! 
+Looks ok for me (the real blue color is much more attractive then on screen):
+![](http://i.imgur.com/xuZhXke.jpg)
+The secret: this is just electric wall mount panel! 
  
